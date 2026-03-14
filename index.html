@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Stock Management</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bg-light">
+    <div class="container-fluid border border-black">
+      <div class="row align-items-stretch min-vh-100">
+<!-- SIDEBAR -->
+        <div class="col-md-3 bg-secondary bg-gradient text-black p-5">
+    
+          <div class="text-center mb-4">
+            <img
+              src="hardware.jpg"
+              alt="Hardware stock"
+              class="img-fluid rounded mb-3"
+            />
+
+            <h5 class="fs-2 fw-bold fst-italic">Nyondo Stock</h5>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label text-black fw-medium">Position</label>
+            <select class="form-select border border-black">
+              <option selected>Select Position</option>
+              <option value="1">Admin</option>
+              <option value="2">Manager</option>
+              <option value="3">Sales Person</option>
+              <option value="4">Procurement Officer</option>
+              <option value="5">Delivery Personnel</option>
+            </select>
+          </div>
+          <div class="list-group border border-black fw-medium">
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-secondary border-bottom border-black"
+            >
+              Dashboard
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-secondary border-bottom border-black"
+            >
+              Sales Management
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-secondary border-bottom border-black"
+            >
+              Supplier Management
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-secondary border-bottom border-black"
+            >
+              Stock Management
+            </a>
+
+            <a
+              href="#"
+              class="list-group-item list-group-item-action list-group-item-secondary border-bottom border-black"
+            >
+              Transport Management
+            </a>
+          </div>
+        </div>
+
+<!-- MAIN CONTENT -->
+        <div class="col-md-9 p-5 bg-light">
+          <h2 class="mb-3 text-center fst-italic fw-bold fs-1">Stock Management</h2>
+
+          <div class="card shadow border border-black min-vh-100">
+            <div class="card-header bg-secondary text-black fw-bold fs-5">
+              Stock Management Form
+            </div>
+
+            <div class="card-body">
+              <form>
+<!-- PRODUCT INFORMATION -->
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fs-5 fw-medium">Product ID</label>
+                    <input type="text" class="form-control border border-black" />
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fs-5 fw-medium">Product Name</label>
+                    <input type="text" class="form-control border border-black" />
+                  </div>
+                </div>
+
+<!-- CATEGORY & BRAND -->
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fs-5 fw-medium"> Item Category</label>
+
+                    <select class="form-select border border-black">
+                      <option>Select Category</option>
+                      <option>Building Materials</option>
+                      <option>Plumbing Materials</option>
+                      <option>Fasteners</option>
+                      <option>Roofing Materials</option>
+                      <option>Safety equipment</option>
+                      <option>Electrical Materials</option>
+                      <option>Painting Materials</option>
+                      <option>Tools</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6 mb-3">
+                    <label class="form-label fs-5 fw-medium">Brand</label>
+                    <input type="text" class="form-control border border-black">
+                  </div>
+                </div>
+
+<!-- SUPPLIER -->
+                <div class="row">
+                  <div class="col-md-4 mb-3">
+                    <label class="form-label fs-5 fw-medium">Supplier ID</label>
+                    <input type="text" class="form-control border border-black" />
+                  </div>
+
+                  <div class="col-md-4 mb-3">
+                    <label class="form-label fs-5 fw-medium">Supplier Name</label>
+                    <input type="text" class="form-control border border-black" />
+                  </div>
+
+                  <div class="col-md-4 mb-3">
+                    <label class="form-label fs-5 fw-medium">Supplier Contact</label>
+                    <input type="text" class="form-control border border-black" />
+                  </div>
+
+                </div>
+
+<!-- STOCK DETAILS -->
+                <div class="row">
+                  <div class="col-md-4 mb-3">
+                    <label class="form-label fs-5 fw-medium">Quantity Received</label>
+                    <input type="number" class="form-control border border-black" />
+                  </div>
+
+                  <div class="col-md-4 mb-3">
+                    <label class="form-label fs-5 fw-medium">Current Stock</label>
+                    <input
+                      type="number"
+                      class="form-control border border-black"
+                    />
+                  </div>
+
+                  <div class="col-md-4 mb-3">
+                    <label class="form-label fs-5 fw-medium">Minimum Stock Level</label>
+                    <input
+                      type="number"
+                      class="form-control border border-black"
+                    />
+                  </div>
+                </div>
+<!-- PRICING -->
+                <div class="row">
+                  <div class="col-md-3 mb-3">
+                    <label class="form-label fs-5 fw-medium">Unit Price</label>
+                    <input
+                      type="number"
+                      class="form-control border border-black"
+                    />
+                  </div>
+
+                  <div class="col-md-3 mb-3">
+                    <label class="form-label fs-5 fw-medium">Total Value</label>
+                    <input
+                      type="number"
+                      class="form-control border border-black"
+                    />
+                  </div>
+
+                  <div class="col-md-3 mb-3">
+                    <label class="form-label fs-5 fw-medium">Amount paid</label>
+                    <input
+                      type="number"
+                      class="form-control border border-black"
+                    />
+                  </div>
+
+                  <div class="col-md-3 mb-3">
+                    <label class="form-label fs-5 fw-medium">Balance</label>
+                    <input
+                      type="number"
+                      class="form-control border border-black"
+                    />
+                  </div>
+
+                </div>
+<!-- BUTTONS -->
+                <div class="mt-4 d-flex gap-5 justify-content-center">
+
+                  <button type="button" class="btn btn-outline-success">
+                    Add Stock
+                  </button>
+                  <button type="button" class="btn btn-outline-danger">
+                    Delete
+                  </button>
+
+                  <button type="button" class="btn btn-outline-warning">
+                    Update
+                  </button>
+
+                  <button type="reset" class="btn btn-outline-secondary">
+                    Clear
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
